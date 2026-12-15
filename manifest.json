@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TNT Trap",
+    "description": "ТНТ ловушка с редстоун-факелом и эффектами",
+    "uuid": "18181818-2929-4040-5151-626262626262",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "19191919-3030-4141-5252-636363636363",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ]
+}
